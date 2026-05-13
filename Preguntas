@@ -1,0 +1,14 @@
+¿Qué es un commit?
+Un commit es un registro de los cambios realizados en un proyecto. Funciona como una “captura” del trabajo en un momento específico y permite guardar modificaciones de forma organizada.
+
+¿Para qué sirve el historial de versiones?
+El historial de versiones sirve para llevar un registro de todos los cambios realizados en un proyecto. Gracias a esto, se pueden revisar modificaciones anteriores, recuperar archivos y corregir errores fácilmente.
+
+¿Qué ventajas tiene GitHub para el trabajo colaborativo?
+GitHub permite que varias personas trabajen en el mismo proyecto al mismo tiempo. Además, facilita compartir código, revisar cambios, organizar tareas y mantener un control de versiones seguro.
+
+¿Qué sucede si un archivo se elimina accidentalmente?
+Si un archivo se elimina por error, normalmente puede recuperarse usando el historial de versiones o regresando a un commit anterior donde el archivo todavía existía.
+
+¿Por qué es importante escribir mensajes claros en los commits?
+Porque ayudan a entender qué cambios se realizaron en el proyecto. Los mensajes claros facilitan el trabajo en equipo, la organización y la identificación de errores o modificaciones importantes.

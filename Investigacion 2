@@ -1,0 +1,104 @@
+1. Repository (Repositorio)
+
+Un Repository o Repositorio es el lugar donde se almacena un proyecto completo, incluyendo:
+
+Código fuente
+Archivos
+Historial de cambios
+Documentación
+
+Se puede comparar con una carpeta inteligente que guarda todo el proyecto y registra cada modificación realizada.
+
+Ejemplo
+
+Un repositorio puede contener:
+
+páginas web
+aplicaciones móviles
+videojuegos
+proyectos escolares
+Función principal
+
+Permitir que varias personas trabajen en el mismo proyecto sin perder información.
+
+2. Commit
+
+Un Commit es un registro o “captura” de los cambios realizados en el proyecto.
+
+Cada vez que un programador modifica archivos y quiere guardar esos cambios oficialmente, realiza un commit.
+
+Características
+Guarda cambios específicos
+Tiene un mensaje descriptivo
+Permite volver a versiones anteriores
+Ejemplo
+
+Mensaje de commit:
+
+“Se corrigió el error de inicio de sesión”
+
+Función principal
+
+Mantener un historial organizado de todas las modificaciones.
+
+3. Branch (Rama)
+
+Una Branch o Rama es una copia separada del proyecto donde se pueden hacer cambios sin afectar la versión principal.
+
+La rama principal suele llamarse:
+
+main
+master
+¿Para qué sirve?
+
+Permite:
+
+probar nuevas funciones
+corregir errores
+experimentar sin dañar el proyecto original
+Ejemplo
+
+Un equipo puede crear:
+
+una rama para diseño
+otra para seguridad
+otra para nuevas funciones
+4. Pull Request (PR)
+
+Un Pull Request es una solicitud para unir cambios realizados en una rama hacia otra rama, generalmente hacia la principal.
+
+Antes de aceptar los cambios:
+
+otros desarrolladores revisan el código
+hacen comentarios
+aprueban o rechazan modificaciones
+Función principal
+
+Facilitar la revisión y colaboración en equipo.
+
+Ejemplo
+
+Un estudiante termina una nueva función en su rama y crea un Pull Request para agregarla al proyecto principal.
+
+5. Fork
+
+Un Fork es una copia completa de un repositorio que se crea en otra cuenta.
+
+Se utiliza principalmente cuando una persona quiere modificar un proyecto ajeno sin afectar el original.
+
+¿Para qué sirve?
+experimentar cambios
+contribuir a proyectos públicos
+crear versiones personalizadas
+
+Diferencias entre Repository, Commit, Branch, Pull Request y Fork
+
+Un Repository (Repositorio) es el espacio principal donde se almacena todo un proyecto, incluyendo archivos, código e historial de cambios. Su función es contener y organizar toda la información del proyecto.
+
+Un Commit es diferente porque no guarda el proyecto completo, sino un registro específico de cambios realizados dentro del repositorio. Cada commit representa una actualización o modificación concreta.
+
+Una Branch (Rama) se diferencia porque permite trabajar en una versión separada del proyecto sin alterar la versión principal. Sirve para desarrollar nuevas funciones o probar cambios de manera segura.
+
+El Pull Request no almacena cambios ni crea copias del proyecto. Su función es solicitar la revisión e integración de cambios realizados en una rama hacia otra rama, normalmente hacia la principal.
+
+Por último, un Fork se diferencia porque crea una copia completa de un repositorio en otra cuenta o perfil. Esto permite modificar proyectos ajenos sin afectar el proyecto original.
